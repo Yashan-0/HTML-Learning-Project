@@ -45,141 +45,134 @@
     =========================================================== -->
     <main>
 
-      <main>
-
     <!-- ==========================================================
-         SECTION: HEADINGS
-         Demonstrates heading hierarchy.
-         ========================================================== -->
+         SECTION: UNORDERED LIST
+         Used when item order does not matter.
+    =========================================================== -->
     <section>
 
-        <h2>HTML Headings</h2>
+        <h2>Available Courses</h2>
 
-        <h3>Heading Level 3</h3>
-        <h4>Heading Level 4</h4>
-        <h5>Heading Level 5</h5>
-        <h6>Heading Level 6</h6>
+        <ul>
+            <li>HTML Fundamentals</li>
+            <li>CSS Fundamentals</li>
+            <li>JavaScript Basics</li>
+            <li>Git & GitHub</li>
+        </ul>
 
     </section>
 
     <hr>
 
     <!-- ==========================================================
-         SECTION: PARAGRAPHS & INLINE FORMATTING
-         ========================================================== -->
+         SECTION: ORDERED LIST
+         Used when sequence matters.
+    =========================================================== -->
     <section>
 
-        <h2>Text Formatting</h2>
+        <h2>Enrollment Process</h2>
 
-        <p>
-            HTML allows text to be
-            <strong>important</strong>,
-            <em>emphasized</em>,
-            <b>bold</b>,
-            <i>italic</i>,
-            <u>underlined</u>,
-            <mark>highlighted</mark>,
-            <small>smaller</small>,
-            <del>deleted</del>,
-            <ins>inserted</ins>,
-            H<sub>2</sub>O,
-            X<sup>2</sup>.
-        </p>
+        <ol>
+            <li>Create an account.</li>
+            <li>Verify your email.</li>
+            <li>Select a course.</li>
+            <li>Start learning.</li>
+        </ol>
 
     </section>
 
     <hr>
 
     <!-- ==========================================================
-         SECTION: ABBREVIATIONS & QUOTATIONS
-         ========================================================== -->
+         SECTION: DESCRIPTION LIST
+         Useful for definitions or key-value information.
+    =========================================================== -->
     <section>
 
-        <h2>Abbreviations & Quotes</h2>
+        <h2>HTML Terms</h2>
 
-        <p>
-            <abbr title="HyperText Markup Language">HTML</abbr>
-            is the standard language for creating web pages.
-        </p>
+        <dl>
+            <dt>HTML</dt>
+            <dd>HyperText Markup Language.</dd>
 
-        <blockquote>
-            "Learning never exhausts the mind."
-        </blockquote>
+            <dt>CSS</dt>
+            <dd>Cascading Style Sheets.</dd>
 
-        <p>
-            Leonardo da Vinci once said,
-            <q>Learning never exhausts the mind.</q>
-        </p>
-
-        <p>
-            Source:
-            <cite>Historical Quotes Collection</cite>
-        </p>
+            <dt>JavaScript</dt>
+            <dd>Programming language for web pages.</dd>
+        </dl>
 
     </section>
 
     <hr>
 
     <!-- ==========================================================
-         SECTION: CODE
-         ========================================================== -->
+         SECTION: LINKS
+         Demonstrates different types of hyperlinks.
+    =========================================================== -->
     <section>
 
-        <h2>Programming Elements</h2>
+        <h2>Useful Links</h2>
 
-        <p>Inline code example:</p>
+        <ul>
 
-        <code>&lt;h1&gt;Hello World&lt;/h1&gt;</code>
+            <li>
+                <a href="https://developer.mozilla.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    MDN Web Docs
+                </a>
+            </li>
 
-        <pre>
-function greet() {
-    console.log("Hello");
-}
-        </pre>
+            <li>
+                <a href="about.html">
+                    About This Project
+                </a>
+            </li>
 
-        <p>
-            Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.
-        </p>
+            <li>
+                <a href="mailto:student@example.com">
+                    Contact by Email
+                </a>
+            </li>
 
-        <p>
-            Output:
-            <samp>Hello World</samp>
-        </p>
+            <li>
+                <a href="tel:+911234567890">
+                    Call Support
+                </a>
+            </li>
 
-        <p>
-            Variable:
-            <var>studentName</var>
-        </p>
+        </ul>
 
     </section>
 
     <hr>
 
     <!-- ==========================================================
-         SECTION: TIME & ADDRESS
-         ========================================================== -->
+         SECTION: IMAGE
+         Demonstrates an accessible image.
+    =========================================================== -->
     <section>
 
-        <h2>Time & Contact</h2>
+        <h2>Student Portal Preview</h2>
 
-        <p>
-            Project created on
-            <time datetime="2026-07-21">
-                July 21, 2026
-            </time>
-        </p>
+        <figure>
 
-        <address>
-            Student Management Portal<br>
-            Email: student@example.com<br>
-            India
-        </address>
+            <img
+                src="images/student-portal.jpg"
+                alt="Illustration of a student using an online learning portal"
+                width="600"
+                height="350">
+
+            <figcaption>
+                Figure 1: Student learning through the online portal.
+            </figcaption>
+
+        </figure>
 
     </section>
 
 </main>
-
-    </main>
 
     <!-- ==========================================================
          FOOTER
